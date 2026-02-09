@@ -390,7 +390,7 @@
             const startTexts = document.getElementById('start-texts');
             
             // 检查是否是2月15号或之后
-            if (false) {
+            if (month < 2 || (month === 2 && day < 15)) {
                 // 不是2月15号，置灰按钮并禁用
                 startBtn.disabled = true;
                 startBtn.classList.remove('bg-gradient-to-r', 'from-pink-600', 'to-purple-700', 'hover:scale-105', 'active:scale-95', 'shadow-[0_0_20px_rgba(255,105,180,0.5)]');
@@ -926,7 +926,7 @@
             const day = today.getDate();
             
             // 检查是否是2月15号或之后
-            if (false) {
+            if (month < 2 || (month === 2 && day < 15)) {
                 alert('2月15号之后才有效哦！');
                 return;
             }
